@@ -35,13 +35,13 @@ A modern, rhythmic brand for agile teams. Friendly, clear, and elevated by our m
 ## 🧸 Vee the Mascot
 
 ### Overview:
-Vee is a **soft, winged creature** that feels:
+Vee is a **soft, friendly, creature** that feels:
 - Curious, calm, and encouraging
 - Designed with a silhouette that can reduce to a line icon
 - Always appears to support, never distract
 
 ### Visual Details:
-- Round head, two small wing-like antennae
+- Round head, two small horn-like antennae
 - Large eyes with light glint
 - Gradient blue-to-soft teal fur for texture
 - Flaps, floats, tilts—no aggressive motion
