@@ -1,8 +1,3 @@
-Absolutely! Below is a **Visual Style Guide for Flythm**, formatted in clean, organized Markdown. It builds on the tone you've set—modern, light, and mascot-friendly—with Vee as a merchandisable and UX-anchored character.
-
----
-
-```markdown
 # 🎨 Flythm Visual Style Guide
 
 A modern, rhythmic brand for agile teams. Friendly, clear, and elevated by our mascot, **Vee**.
@@ -121,6 +116,3 @@ Vee is a **soft, winged creature** that feels:
 - Over-animate or crowd the screen with mascot elements
 - Use conflicting brand colors (e.g., red or green for neutral UI)
 - Flatten or pixelate Vee—always use vector or high-res assets
-
----
-```
